@@ -773,7 +773,7 @@
                 <div class="product-extras">
                     <div class="extra-item">
                         <i class="fas fa-truck"></i>
-                        <span>Livraison gratuite dès 75 000 FCFA</span>
+                        <span>Livraison gratuite dès 50 000 FCFA à Pointe-Noire et Brazzaville</span>
                     </div>
                     <div class="extra-item">
                         <i class="fas fa-rotate-left"></i>
@@ -840,7 +840,7 @@
             
             <div class="tab-content" id="shipping">
                 <h3>Informations de livraison</h3>
-                <p><strong>France métropolitaine :</strong> Livraison gratuite dès 75 000 FCFA d'achat. Sinon 3 500 FCFA.</p>
+                <p><strong>Pointe-Noire et Brazzaville :</strong> Livraison gratuite dès 50 000 FCFA d'achat. Sinon 2 000 FCFA.</p>
                 <br>
                 <p><strong>DOM-TOM :</strong> À partir de 12,90€.</p>
                 <br>

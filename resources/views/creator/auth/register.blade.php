@@ -468,7 +468,7 @@
                             id="location" 
                             name="location" 
                             class="form-control" 
-                            placeholder="Ex: Paris, France" 
+                            placeholder="Ex: Pointe-Noire, Congo" 
                             value="{{ old('location') }}"
                         >
                     </div>

@@ -459,7 +459,7 @@
                     <i class="fas fa-chevron-down"></i>
                 </div>
                 <div class="faq-answer">
-                    France métropolitaine : 3-5 jours ouvrés. DOM-TOM : 7-14 jours ouvrés. International : 10-21 jours selon la destination. Les délais sont indicatifs et peuvent varier pendant les périodes de forte activité.
+                    Pointe-Noire et Brazzaville : 24 à 48 h. Zone CEMAC : 3 à 7 jours. Reste de l'Afrique : 5 à 14 jours. Europe : 7 à 14 jours. International : 10 à 21 jours selon la destination. Les délais sont indicatifs et peuvent varier pendant les périodes de forte activité.
                 </div>
             </div>
             
@@ -469,7 +469,7 @@
                     <i class="fas fa-chevron-down"></i>
                 </div>
                 <div class="faq-answer">
-                    Oui, la livraison est offerte en France métropolitaine pour toute commande supérieure à 75 000 FCFA. En dessous de ce montant, les frais de port sont de 3 500 FCFA.
+                    Oui, la livraison est offerte à Pointe-Noire et Brazzaville dès 50 000 FCFA d'achat. En dessous, les frais de livraison sont de 2 000 FCFA. Pour les autres destinations (zone CEMAC, reste de l'Afrique, Europe, international), les frais et seuils de gratuité varient selon la zone.
                 </div>
             </div>
             

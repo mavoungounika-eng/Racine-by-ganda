@@ -475,7 +475,7 @@
         <div class="faq-grid">
             <div class="faq-item">
                 <h4><i class="fas fa-truck"></i> Quels sont les délais de livraison ?</h4>
-                <p>La livraison standard est de 3 à 7 jours ouvrés en France métropolitaine.</p>
+                <p>La livraison est de 24 à 48 h à Pointe-Noire et Brazzaville, et de 3 à 7 jours dans la zone CEMAC.</p>
             </div>
             <div class="faq-item">
                 <h4><i class="fas fa-rotate-left"></i> Comment effectuer un retour ?</h4>

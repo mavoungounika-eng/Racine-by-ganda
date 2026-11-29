@@ -443,7 +443,7 @@
                 $heroSection = $cmsPage?->section('hero');
                 $heroData = $heroSection?->data ?? [];
             @endphp
-            <span class="hero-badge">{{ $heroData['badge'] ?? '📍 Paris, France' }}</span>
+            <span class="hero-badge">{{ $heroData['badge'] ?? '📍 Pointe-Noire, Congo' }}</span>
             <h1 class="hero-title">
                 {!! $heroData['title'] ?? 'Notre <span class="highlight">Showroom</span>' !!}
             </h1>

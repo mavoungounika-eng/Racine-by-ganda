@@ -188,7 +188,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 <div class="hero-image-float hero-float-1">
                     <div class="hero-float-content">
                         <div class="hero-float-icon"><i class="fas fa-truck"></i></div>
-                        <div class="hero-float-text"><h4>Livraison Express</h4><span>Partout en France</span></div>
+                        <div class="hero-float-text"><h4>Livraison en Afrique</h4><span>International sur demande</span></div>
                     </div>
                 </div>
                 <div class="hero-image-float hero-float-2">
