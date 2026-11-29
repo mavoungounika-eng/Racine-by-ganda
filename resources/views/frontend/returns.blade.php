@@ -399,15 +399,15 @@
             <div class="guarantee-features">
                 <div class="guarantee-feature">
                     <i class="fas fa-undo"></i>
-                    <span>Retours gratuits en France</span>
+                    <span>Retours gratuits à Pointe-Noire</span>
                 </div>
                 <div class="guarantee-feature">
                     <i class="fas fa-exchange-alt"></i>
                     <span>Échanges illimités</span>
                 </div>
                 <div class="guarantee-feature">
-                    <i class="fas fa-euro-sign"></i>
-                    <span>Remboursement sous 7 jours</span>
+                    <i class="fas fa-money-bill-wave"></i>
+                    <span>Remboursement sous 14 jours</span>
                 </div>
             </div>
         </div>
@@ -423,22 +423,22 @@
                 <div class="step-card">
                     <div class="step-number">1</div>
                     <h3>Demande en ligne</h3>
-                    <p>Connectez-vous à votre compte et sélectionnez les articles à retourner.</p>
+                    <p>Connectez-vous à votre compte, ouvrez la commande livrée concernée et indiquez le motif de votre retour.</p>
                 </div>
                 <div class="step-card">
                     <div class="step-number">2</div>
-                    <h3>Étiquette prépayée</h3>
-                    <p>Recevez votre étiquette de retour gratuite par email.</p>
+                    <h3>Réponse du support</h3>
+                    <p>Notre équipe vous répond par la messagerie du site.</p>
                 </div>
                 <div class="step-card">
                     <div class="step-number">3</div>
-                    <h3>Envoi du colis</h3>
-                    <p>Déposez votre colis en point relais ou bureau de poste.</p>
+                    <h3>Dépôt de l'article</h3>
+                    <p>À Pointe-Noire, déposez l'article au showroom de la Galerie NF. Pour les autres destinations, convenez des modalités d'envoi avec le support.</p>
                 </div>
                 <div class="step-card">
                     <div class="step-number">4</div>
                     <h3>Remboursement</h3>
-                    <p>Recevez votre remboursement sous 5-7 jours ouvrés.</p>
+                    <p>Une fois l'article reçu et vérifié, vous êtes remboursé sous 14 jours, par le moyen de paiement utilisé pour votre commande.</p>
                 </div>
             </div>
         </div>
@@ -485,7 +485,7 @@
                 <div class="refund-card">
                     <div class="refund-icon"><i class="fas fa-credit-card"></i></div>
                     <h3>Carte bancaire</h3>
-                    <p>Remboursement sur le moyen de paiement d'origine sous 5-7 jours ouvrés.</p>
+                    <p>Remboursement par le moyen de paiement utilisé pour votre commande, sous 14 jours.</p>
                 </div>
                 <div class="refund-card">
                     <div class="refund-icon"><i class="fas fa-wallet"></i></div>
@@ -513,7 +513,7 @@
                     <i class="fas fa-chevron-down"></i>
                 </div>
                 <div class="faq-answer">
-                    Les retours sont gratuits en France métropolitaine. Pour les autres destinations, les frais de retour sont à la charge du client.
+                    Les retours sont gratuits à Pointe-Noire. Pour les autres destinations, les frais de retour sont à la charge du client.
                 </div>
             </div>
             
@@ -533,7 +533,7 @@
                     <i class="fas fa-chevron-down"></i>
                 </div>
                 <div class="faq-answer">
-                    Le remboursement est effectué sous 5-7 jours ouvrés après réception et vérification de l'article. Vous recevrez un email de confirmation.
+                    Le remboursement est effectué sous 14 jours à compter de la réception de l'article, après vérification de sa conformité aux conditions de retour, par le moyen de paiement utilisé pour votre commande.
                 </div>
             </div>
             
