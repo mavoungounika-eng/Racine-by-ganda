@@ -222,7 +222,7 @@
                     <h2><span class="number">1</span> Objet et champ d'application</h2>
                     <p>Les présentes Conditions Générales de Vente (CGV) régissent les relations contractuelles entre {{ config('company.name') }}, société par actions simplifiée au capital de
                     @if(config('company.capital'))
-                        {{ number_format(config('company.capital'), 0, ',', ' ') }} €
+                        {{ config('company.capital') }}
                     @else
                         <!-- TODO PROD BLOQUANT: Renseigner capital social avant mise en ligne -->
                         <span class="todo-prod" style="display:none">[CAPITAL_A_RENSEIGNER]</span><em>(à renseigner)</em>
