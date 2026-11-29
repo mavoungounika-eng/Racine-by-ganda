@@ -539,11 +539,11 @@
             
             <div class="faq-item">
                 <div class="faq-question">
-                    <h4>Puis-je retourner un article soldé ?</h4>
+                    <h4>Puis-je retourner ou échanger un article soldé ?</h4>
                     <i class="fas fa-chevron-down"></i>
                 </div>
                 <div class="faq-answer">
-                    Les articles soldés jusqu'à -40% peuvent être retournés. Au-delà de -50% de réduction, les articles sont ni repris ni échangés.
+                    Oui. Les articles soldés ou en promotion sont repris et échangés dans les mêmes conditions que les autres articles, quel que soit leur prix.
                 </div>
             </div>
         </div>
