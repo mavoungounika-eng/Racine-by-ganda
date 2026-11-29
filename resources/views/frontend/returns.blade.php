@@ -403,7 +403,7 @@
                 </div>
                 <div class="guarantee-feature">
                     <i class="fas fa-exchange-alt"></i>
-                    <span>Échanges illimités</span>
+                    <span>Échange de taille ou de couleur</span>
                 </div>
                 <div class="guarantee-feature">
                     <i class="fas fa-money-bill-wave"></i>
