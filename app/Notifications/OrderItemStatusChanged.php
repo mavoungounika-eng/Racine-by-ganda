@@ -59,7 +59,7 @@ class OrderItemStatusChanged extends Notification implements ShouldQueue
         return match ($this->item->status) {
             'shipped'          => "Votre article {$name} a été expédié. Vous le recevrez sous 2-5 jours ouvrés.",
             'delivered'        => "Votre article {$name} a été marqué comme livré. Vous pouvez confirmer la réception depuis votre espace client.",
-            'refunded'         => "Votre remboursement pour {$name} a été traité. Il apparaîtra sous 3-5 jours ouvrés.",
+            'refunded'         => "Votre remboursement pour {$name} a été validé. Il sera effectué par le moyen de paiement utilisé pour votre commande, dans un délai de 14 jours.",
             'return_requested' => "Votre demande de retour pour {$name} a bien été reçue. Nous reviendrons vers vous sous 48h.",
             'disputed'         => "Votre signalement concernant {$name} a été pris en compte par notre équipe.",
             default             => "Le statut de votre article {$name} a été mis à jour.",
@@ -71,7 +71,7 @@ class OrderItemStatusChanged extends Notification implements ShouldQueue
         return match ($this->item->status) {
             'shipped'          => 'Votre article a été expédié',
             'delivered'        => 'Votre article a été livré',
-            'refunded'         => 'Votre remboursement a été traité',
+            'refunded'         => 'Votre remboursement a été validé',
             'return_requested' => 'Demande de retour reçue',
             'disputed'         => 'Signalement pris en compte',
             default             => 'Mise à jour de votre commande',

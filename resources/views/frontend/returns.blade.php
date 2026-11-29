@@ -519,11 +519,11 @@
             
             <div class="faq-item">
                 <div class="faq-question">
-                    <h4>Puis-je échanger contre une autre taille ?</h4>
+                    <h4>Puis-je échanger contre une autre taille ou une autre couleur ?</h4>
                     <i class="fas fa-chevron-down"></i>
                 </div>
                 <div class="faq-answer">
-                    Oui ! L'échange contre une autre taille est gratuit. Si la taille souhaitée n'est plus disponible, vous serez intégralement remboursé.
+                    Oui. Vous pouvez échanger un article contre une autre taille ou une autre couleur dans les 30 jours suivant la réception, aux mêmes conditions que les retours : article non porté, non lavé, avec ses étiquettes d'origine. L'échange dépend de la disponibilité de la taille ou de la couleur demandée et se limite à un échange par article. Faites votre demande depuis votre espace client en précisant la taille ou la couleur souhaitée.
                 </div>
             </div>
             
@@ -533,7 +533,7 @@
                     <i class="fas fa-chevron-down"></i>
                 </div>
                 <div class="faq-answer">
-                    Le remboursement est effectué sous 14 jours à compter de la réception de l'article, après vérification de sa conformité aux conditions de retour, par le moyen de paiement utilisé pour votre commande.
+                    Le remboursement est effectué sous 14 jours à compter de la réception de l'article, après vérification de sa conformité aux conditions de retour, par le moyen de paiement utilisé pour votre commande. Vous recevez un email de confirmation lorsque votre remboursement est validé.
                 </div>
             </div>
             
