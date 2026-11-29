@@ -142,8 +142,8 @@
             <div class="feature-item">
                 <div class="feature-icon"><i class="fas fa-truck"></i></div>
                 <div class="feature-text">
-                    <h4>Livraison Gratuite</h4>
-                    <span>Dès 75 000 FCFA d'achat</span>
+                    <h4>Livraison offerte</h4>
+                    <span>Dès 50 000 FCFA · Pointe-Noire et Brazzaville</span>
                 </div>
             </div>
             <div class="feature-item">
