@@ -436,3 +436,9 @@
     .hero-image-float { animation: none; }
     .hero-slide-video { display: none; }
 }
+
+
+/* ===== WHATSAPP (barre d'avantages) ===== */
+a.feature-item { text-decoration: none; color: inherit; }
+.feature-item--whatsapp .feature-icon i { color: #25D366; }
+.feature-item--whatsapp:hover h4 { color: #25D366; }

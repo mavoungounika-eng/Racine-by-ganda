@@ -836,5 +836,11 @@
     
     {{-- SCROLL TO TOP BUTTON --}}
     @include('components.scroll-to-top')
+@if(config('company.phone'))
+<a class="whatsapp-float" target="_blank" rel="noopener" aria-label="Écrire à Racine by Ganda sur WhatsApp"
+   href="https://wa.me/{{ preg_replace('/\D/', '', config('company.phone')) }}?text={{ rawurlencode('Bonjour, je souhaite des informations sur vos créations.') }}">
+    <i class="fab fa-whatsapp"></i>
+</a>
+@endif
 </body>
 </html>

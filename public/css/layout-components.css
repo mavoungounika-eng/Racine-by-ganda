@@ -412,3 +412,29 @@
     padding: 0 !important;
     margin-bottom: 1.5rem !important;
 }
+
+
+
+/* ===== WHATSAPP (bouton flottant) ===== */
+.whatsapp-float {
+    position: fixed;
+    right: 20px;
+    bottom: 90px;
+    z-index: 999;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: #25D366;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    text-decoration: none;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s ease;
+}
+.whatsapp-float:hover { transform: scale(1.08); color: #fff; }
+@media (max-width: 768px) {
+    .whatsapp-float { right: 16px; bottom: 84px; width: 52px; height: 52px; font-size: 28px; }
+}

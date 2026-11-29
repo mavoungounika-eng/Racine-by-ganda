@@ -160,13 +160,14 @@
                     <span>Sous 30 jours</span>
                 </div>
             </div>
-            <div class="feature-item">
-                <div class="feature-icon"><i class="fas fa-headset"></i></div>
+            <a class="feature-item feature-item--whatsapp" target="_blank" rel="noopener"
+               href="https://wa.me/{{ preg_replace('/\D/', '', config('company.phone')) }}?text={{ rawurlencode('Bonjour, je souhaite des informations sur vos créations.') }}">
+                <div class="feature-icon"><i class="fab fa-whatsapp"></i></div>
                 <div class="feature-text">
-                    <h4>Support 7j/7</h4>
-                    <span>À votre écoute</span>
+                    <h4>WhatsApp</h4>
+                    <span>Écrivez-nous directement</span>
                 </div>
-            </div>
+            </a>
         </div>
     </div>
 </section>
