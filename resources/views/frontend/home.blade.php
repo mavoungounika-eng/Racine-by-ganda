@@ -46,12 +46,12 @@
         <div class="container">
             <div class="hero-content">
                 <div class="hero-text">
-                    <span class="hero-badge">Nouvelle Collection 2025</span>
+                    <span class="hero-badge">Nouvelle Collection 2027 · Pointe-Noire</span>
                     <h1 class="hero-title">
                         L'Élégance<br><span class="highlight">Africaine</span><br>Réinventée
                     </h1>
                     <p class="hero-description">
-                        Découvrez des créations uniques qui célèbrent notre héritage. Des pièces artisanales confectionnées par les meilleurs créateurs africains.
+                        Prêt-à-porter de créateurs africains, atelier sur-mesure et showroom à la Galerie NF, à Pointe-Noire. Livraison en Afrique, expédition internationale sur demande.
                     </p>
                     <div class="hero-cta">
                         <a href="{{ route('frontend.shop') }}" class="btn-primary-custom">
@@ -63,6 +63,7 @@
                             Nos créateurs
                         </a>
                     </div>
+                    <p class="hero-zone"><i class="fas fa-globe-africa"></i> Afrique : livraison · International : sur demande</p>
                 </div>
                 <div class="hero-image">
     <div class="hero-slider" id="heroSlider">
@@ -114,8 +115,8 @@
                         <div class="hero-float-content">
                             <div class="hero-float-icon"><i class="fas fa-truck"></i></div>
                             <div class="hero-float-text">
-                                <h4>Livraison Express</h4>
-                                <span>Partout en France</span>
+                                <h4>Livraison en Afrique</h4>
+                                <span>International sur demande</span>
                             </div>
                         </div>
                     </div>
@@ -123,8 +124,8 @@
                         <div class="hero-float-content">
                             <div class="hero-float-icon"><i class="fas fa-award"></i></div>
                             <div class="hero-float-text">
-                                <h4>100% Authentique</h4>
-                                <span>Fait main en Afrique</span>
+                                <h4>Fait main en Afrique</h4>
+                                <span>Créateurs sélectionnés</span>
                             </div>
                         </div>
                     </div>

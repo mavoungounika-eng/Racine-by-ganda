@@ -1,3 +1,20 @@
+/* ===== HERO FOND (restauré) ===== */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+    background: linear-gradient(135deg, #160D0C 0%, #ED5F1E 100%);
+    overflow: hidden;
+}
+
+.hero-bg-pattern {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23D4A574' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    opacity: 0.5;
+}
+
 .hero-cta {
     display: flex;
     gap: 1rem;
@@ -41,6 +58,59 @@
     border-color: white;
 }
 
+/* ===== HERO LAYOUT (restauré) ===== */
+.hero-content {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+    padding: 2rem 0;
+}
+
+.hero-text {
+    color: white;
+}
+
+.hero-title {
+    font-family: 'Aleppo', 'Aileron', serif;
+    font-size: 4.5rem;
+    font-weight: 600;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+}
+
+.hero-title .highlight {
+    color: #FFB800;
+    position: relative;
+}
+
+.hero-description {
+    font-size: 1.15rem;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 2.5rem;
+    max-width: 500px;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(1.2); }
+}
+
+/* ===== HERO ZONE DE LIVRAISON ===== */
+.hero-zone {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 1.25rem;
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.8);
+}
+.hero-zone i { color: #FFB800; }
+@media (max-width: 1024px) { .hero-zone { justify-content: center; } }
+
 /* ===== HERO IMAGE WRAPPER ===== */
 .hero-image {
     position: relative;
@@ -52,7 +122,7 @@
 .hero-slider {
     position: relative;
     width: 100%;
-    height: 520px;
+    height: clamp(380px, 72vh, 700px);
     border-radius: 24px;
     overflow: hidden;
     box-shadow: 0 32px 80px rgba(22, 13, 12, 0.35);
@@ -325,7 +395,7 @@
 @media (max-width: 1024px) {
     .hero-content { grid-template-columns: 1fr; text-align: center; }
     /* NE PAS cacher .hero-image — le slider doit rester visible */
-    .hero-slider { height: 400px; }
+    .hero-slider { height: clamp(320px, 55vh, 520px); }
     .hero-title { font-size: 3rem; }
     .hero-description { margin: 0 auto 2rem; }
     .hero-cta { justify-content: center; }
@@ -338,7 +408,7 @@
 }
 
 @media (max-width: 768px) {
-    .hero-slider { height: 56vw; min-height: 220px; max-height: 420px; border-radius: 16px; }
+    .hero-slider { height: clamp(280px, 80vw, 520px); border-radius: 16px; }
     .hero-title { font-size: 2.5rem; }
     .section-title { font-size: 2rem; }
     .features-grid { grid-template-columns: 1fr; }
@@ -350,7 +420,7 @@
 }
 
 @media (max-width: 480px) {
-    .hero-slider { height: 64vw; min-height: 200px; border-radius: 12px; }
+    .hero-slider { height: clamp(260px, 95vw, 460px); border-radius: 12px; }
     .hero-title { font-size: 2rem; }
     .section-title { font-size: 1.5rem; }
     .hero-racine { min-height: 50vh; }
