@@ -468,7 +468,6 @@
                         <li><i class="fas fa-times"></i> Étiquettes retirées ou endommagées</li>
                         <li><i class="fas fa-times"></i> Articles personnalisés ou sur-mesure</li>
                         <li><i class="fas fa-times"></i> Sous-vêtements et maillots de bain</li>
-                        <li><i class="fas fa-times"></i> Articles soldés à -50% ou plus</li>
                     </ul>
                 </div>
             </div>
@@ -484,18 +483,13 @@
             <div class="refund-grid">
                 <div class="refund-card">
                     <div class="refund-icon"><i class="fas fa-credit-card"></i></div>
-                    <h3>Carte bancaire</h3>
+                    <h3>Moyen de paiement d'origine</h3>
                     <p>Remboursement par le moyen de paiement utilisé pour votre commande, sous 14 jours.</p>
-                </div>
-                <div class="refund-card">
-                    <div class="refund-icon"><i class="fas fa-wallet"></i></div>
-                    <h3>Avoir boutique</h3>
-                    <p>Avoir valable 1 an, utilisable sur tout le site. Crédité sous 24h.</p>
                 </div>
                 <div class="refund-card">
                     <div class="refund-icon"><i class="fas fa-exchange-alt"></i></div>
                     <h3>Échange</h3>
-                    <p>Échangez contre une autre taille ou un autre produit. Livraison offerte.</p>
+                    <p>Échangez contre une autre taille ou une autre couleur, selon la disponibilité.</p>
                 </div>
             </div>
         </div>
