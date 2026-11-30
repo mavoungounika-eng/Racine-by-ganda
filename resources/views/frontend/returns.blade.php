@@ -3,9 +3,9 @@
 @section('title', $cmsPage?->seo_title ?? $cmsPage?->title ?? 'Retours & Échanges - RACINE BY GANDA')
 
 @push('styles')
-<style>
+<style nonce="{{ csp_nonce() }}">
     .returns-hero {
-        background: linear-gradient(135deg, #2C1810 0%, #1a0f09 100%);
+        background: linear-gradient(135deg, #160D0C 0%, #160D0C 100%);
         padding: 5rem 0;
         margin-top: -70px;
         padding-top: calc(5rem + 70px);
@@ -28,12 +28,12 @@
     
     .returns-content {
         padding: 4rem 0;
-        background: #F8F6F3;
+        background: rgba(22,13,12,0.05);
     }
     
     /* GUARANTEE */
     .guarantee-banner {
-        background: linear-gradient(135deg, #D4A574 0%, #8B5A2B 100%);
+        background: linear-gradient(135deg, #FFB800 0%, #ED5F1E 100%);
         border-radius: 24px;
         padding: 3rem;
         text-align: center;
@@ -83,8 +83,8 @@
     
     .section-tag {
         display: inline-block;
-        background: rgba(212, 165, 116, 0.1);
-        color: #8B5A2B;
+        background: rgba(237, 95, 30, 0.08);
+        color: #160D0C;
         padding: 0.5rem 1.5rem;
         border-radius: 20px;
         font-size: 0.8rem;
@@ -98,7 +98,7 @@
         font-family: 'Cormorant Garamond', serif;
         font-size: 2.5rem;
         font-weight: 600;
-        color: #2C1810;
+        color: #160D0C;
     }
     
     .steps-grid {
@@ -115,7 +115,7 @@
         left: 15%;
         right: 15%;
         height: 2px;
-        background: linear-gradient(90deg, #D4A574, #8B5A2B);
+        background: linear-gradient(90deg, #FFB800, #160D0C);
     }
     
     .step-card {
@@ -130,7 +130,7 @@
     .step-number {
         width: 60px;
         height: 60px;
-        background: linear-gradient(135deg, #D4A574 0%, #8B5A2B 100%);
+        background: linear-gradient(135deg, #FFB800 0%, #ED5F1E 100%);
         border-radius: 50%;
         display: flex;
         align-items: center;
@@ -145,12 +145,12 @@
     .step-card h3 {
         font-size: 1.15rem;
         font-weight: 600;
-        color: #2C1810;
+        color: #160D0C;
         margin-bottom: 0.75rem;
     }
     
     .step-card p {
-        color: #8B7355;
+        color: rgba(22,13,12,0.5);
         font-size: 0.95rem;
         line-height: 1.6;
     }
@@ -172,7 +172,7 @@
     .condition-column h3 {
         font-size: 1.25rem;
         font-weight: 600;
-        color: #2C1810;
+        color: #160D0C;
         margin-bottom: 1.5rem;
         display: flex;
         align-items: center;
@@ -184,7 +184,7 @@
     }
     
     .condition-column h3 i.fa-times-circle {
-        color: #EF4444;
+        color: #DC2626;
     }
     
     .condition-column ul {
@@ -197,8 +197,8 @@
         align-items: flex-start;
         gap: 0.75rem;
         padding: 0.75rem 0;
-        color: #5C4A3D;
-        border-bottom: 1px solid #E5DDD3;
+        color: rgba(22,13,12,0.6);
+        border-bottom: 1px solid rgba(22,13,12,0.1);
     }
     
     .condition-column li:last-child {
@@ -214,7 +214,7 @@
     }
     
     .refuse-list li i {
-        color: #EF4444;
+        color: #DC2626;
     }
     
     /* REFUND */
@@ -232,7 +232,7 @@
     }
     
     .refund-card {
-        background: #F8F6F3;
+        background: rgba(22,13,12,0.05);
         border-radius: 16px;
         padding: 2rem;
         text-align: center;
@@ -241,25 +241,25 @@
     .refund-icon {
         width: 70px;
         height: 70px;
-        background: linear-gradient(135deg, rgba(212, 165, 116, 0.1) 0%, rgba(139, 90, 43, 0.1) 100%);
+        background: linear-gradient(135deg, rgba(237, 95, 30, 0.08) 0%, rgba(237, 95, 30, 0.08) 100%);
         border-radius: 16px;
         display: flex;
         align-items: center;
         justify-content: center;
         margin: 0 auto 1.25rem;
         font-size: 1.75rem;
-        color: #D4A574;
+        color: #FFB800;
     }
     
     .refund-card h3 {
         font-size: 1.1rem;
         font-weight: 600;
-        color: #2C1810;
+        color: #160D0C;
         margin-bottom: 0.5rem;
     }
     
     .refund-card p {
-        color: #8B7355;
+        color: rgba(22,13,12,0.5);
         font-size: 0.95rem;
         line-height: 1.6;
     }
@@ -272,7 +272,7 @@
     }
     
     .faq-item {
-        background: #F8F6F3;
+        background: rgba(22,13,12,0.05);
         border-radius: 16px;
         margin-bottom: 1rem;
         overflow: hidden;
@@ -288,24 +288,24 @@
     }
     
     .faq-question:hover {
-        background: rgba(212, 165, 116, 0.1);
+        background: rgba(237, 95, 30, 0.08);
     }
     
     .faq-question h4 {
         font-size: 1.05rem;
         font-weight: 600;
-        color: #2C1810;
+        color: #160D0C;
         margin: 0;
     }
     
     .faq-question i {
-        color: #D4A574;
+        color: #FFB800;
         transition: transform 0.3s;
     }
     
     .faq-answer {
         padding: 0 1.5rem 1.5rem;
-        color: #5C4A3D;
+        color: rgba(22,13,12,0.6);
         line-height: 1.8;
         display: none;
     }
@@ -325,7 +325,7 @@
     }
     
     .cta-box {
-        background: linear-gradient(135deg, #2C1810 0%, #1a0f09 100%);
+        background: linear-gradient(135deg, #160D0C 0%, #160D0C 100%);
         border-radius: 24px;
         padding: 3rem;
         color: white;
@@ -347,7 +347,7 @@
         align-items: center;
         gap: 0.75rem;
         padding: 1rem 2rem;
-        background: linear-gradient(135deg, #D4A574 0%, #8B5A2B 100%);
+        background: linear-gradient(135deg, #FFB800 0%, #ED5F1E 100%);
         color: white;
         border-radius: 50px;
         text-decoration: none;
@@ -357,7 +357,7 @@
     
     .btn-cta:hover {
         transform: translateY(-3px);
-        box-shadow: 0 15px 40px rgba(212, 165, 116, 0.3);
+        box-shadow: 0 15px 40px rgba(255, 184, 0, 0.3);
         color: white;
     }
     
@@ -399,15 +399,15 @@
             <div class="guarantee-features">
                 <div class="guarantee-feature">
                     <i class="fas fa-undo"></i>
-                    <span>Retours gratuits en France</span>
+                    <span>Retours gratuits à Pointe-Noire</span>
                 </div>
                 <div class="guarantee-feature">
                     <i class="fas fa-exchange-alt"></i>
-                    <span>Échanges illimités</span>
+                    <span>Échange de taille ou de couleur</span>
                 </div>
                 <div class="guarantee-feature">
-                    <i class="fas fa-euro-sign"></i>
-                    <span>Remboursement sous 7 jours</span>
+                    <i class="fas fa-money-bill-wave"></i>
+                    <span>Remboursement sous 14 jours</span>
                 </div>
             </div>
         </div>
@@ -423,22 +423,22 @@
                 <div class="step-card">
                     <div class="step-number">1</div>
                     <h3>Demande en ligne</h3>
-                    <p>Connectez-vous à votre compte et sélectionnez les articles à retourner.</p>
+                    <p>Connectez-vous à votre compte, ouvrez la commande livrée concernée et indiquez le motif de votre retour.</p>
                 </div>
                 <div class="step-card">
                     <div class="step-number">2</div>
-                    <h3>Étiquette prépayée</h3>
-                    <p>Recevez votre étiquette de retour gratuite par email.</p>
+                    <h3>Réponse du support</h3>
+                    <p>Notre équipe vous répond par la messagerie du site.</p>
                 </div>
                 <div class="step-card">
                     <div class="step-number">3</div>
-                    <h3>Envoi du colis</h3>
-                    <p>Déposez votre colis en point relais ou bureau de poste.</p>
+                    <h3>Dépôt de l'article</h3>
+                    <p>À Pointe-Noire, déposez l'article au showroom de la Galerie NF. Pour les autres destinations, convenez des modalités d'envoi avec le support.</p>
                 </div>
                 <div class="step-card">
                     <div class="step-number">4</div>
                     <h3>Remboursement</h3>
-                    <p>Recevez votre remboursement sous 5-7 jours ouvrés.</p>
+                    <p>Une fois l'article reçu et vérifié, vous êtes remboursé sous 14 jours, par le moyen de paiement utilisé pour votre commande.</p>
                 </div>
             </div>
         </div>
@@ -468,7 +468,6 @@
                         <li><i class="fas fa-times"></i> Étiquettes retirées ou endommagées</li>
                         <li><i class="fas fa-times"></i> Articles personnalisés ou sur-mesure</li>
                         <li><i class="fas fa-times"></i> Sous-vêtements et maillots de bain</li>
-                        <li><i class="fas fa-times"></i> Articles soldés à -50% ou plus</li>
                     </ul>
                 </div>
             </div>
@@ -484,18 +483,13 @@
             <div class="refund-grid">
                 <div class="refund-card">
                     <div class="refund-icon"><i class="fas fa-credit-card"></i></div>
-                    <h3>Carte bancaire</h3>
-                    <p>Remboursement sur le moyen de paiement d'origine sous 5-7 jours ouvrés.</p>
-                </div>
-                <div class="refund-card">
-                    <div class="refund-icon"><i class="fas fa-wallet"></i></div>
-                    <h3>Avoir boutique</h3>
-                    <p>Avoir valable 1 an, utilisable sur tout le site. Crédité sous 24h.</p>
+                    <h3>Moyen de paiement d'origine</h3>
+                    <p>Remboursement par le moyen de paiement utilisé pour votre commande, sous 14 jours.</p>
                 </div>
                 <div class="refund-card">
                     <div class="refund-icon"><i class="fas fa-exchange-alt"></i></div>
                     <h3>Échange</h3>
-                    <p>Échangez contre une autre taille ou un autre produit. Livraison offerte.</p>
+                    <p>Échangez contre une autre taille ou une autre couleur, selon la disponibilité.</p>
                 </div>
             </div>
         </div>
@@ -513,17 +507,17 @@
                     <i class="fas fa-chevron-down"></i>
                 </div>
                 <div class="faq-answer">
-                    Les retours sont gratuits en France métropolitaine. Pour les autres destinations, les frais de retour sont à la charge du client.
+                    Les retours sont gratuits à Pointe-Noire. Pour les autres destinations, les frais de retour sont à la charge du client.
                 </div>
             </div>
             
             <div class="faq-item">
                 <div class="faq-question">
-                    <h4>Puis-je échanger contre une autre taille ?</h4>
+                    <h4>Puis-je échanger contre une autre taille ou une autre couleur ?</h4>
                     <i class="fas fa-chevron-down"></i>
                 </div>
                 <div class="faq-answer">
-                    Oui ! L'échange contre une autre taille est gratuit. Si la taille souhaitée n'est plus disponible, vous serez intégralement remboursé.
+                    Oui. Vous pouvez échanger un article contre une autre taille ou une autre couleur dans les 30 jours suivant la réception, aux mêmes conditions que les retours : article non porté, non lavé, avec ses étiquettes d'origine. L'échange dépend de la disponibilité de la taille ou de la couleur demandée et se limite à un échange par article. Faites votre demande depuis votre espace client en précisant la taille ou la couleur souhaitée.
                 </div>
             </div>
             
@@ -533,17 +527,17 @@
                     <i class="fas fa-chevron-down"></i>
                 </div>
                 <div class="faq-answer">
-                    Le remboursement est effectué sous 5-7 jours ouvrés après réception et vérification de l'article. Vous recevrez un email de confirmation.
+                    Le remboursement est effectué sous 14 jours à compter de la réception de l'article, après vérification de sa conformité aux conditions de retour, par le moyen de paiement utilisé pour votre commande. Vous recevez un email de confirmation lorsque votre remboursement est validé.
                 </div>
             </div>
             
             <div class="faq-item">
                 <div class="faq-question">
-                    <h4>Puis-je retourner un article soldé ?</h4>
+                    <h4>Puis-je retourner ou échanger un article soldé ?</h4>
                     <i class="fas fa-chevron-down"></i>
                 </div>
                 <div class="faq-answer">
-                    Les articles soldés jusqu'à -40% peuvent être retournés. Au-delà de -50% de réduction, les articles sont ni repris ni échangés.
+                    Oui. Les articles soldés ou en promotion sont repris et échangés dans les mêmes conditions que les autres articles, quel que soit leur prix.
                 </div>
             </div>
         </div>
@@ -563,7 +557,7 @@
 @endsection
 
 @push('scripts')
-<script>
+<script nonce="{{ csp_nonce() }}">
 document.querySelectorAll('.faq-question').forEach(question => {
     question.addEventListener('click', function() {
         const item = this.parentElement;
