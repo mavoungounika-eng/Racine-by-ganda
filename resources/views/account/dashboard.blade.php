@@ -715,7 +715,7 @@
             <!-- COLONNE DROITE : Fidélité + Actions Rapides -->
             <div class="dashboard-sidebar">
                 <!-- CARTE FIDÉLITÉ -->
-                @if($loyalty)
+                @if(false && $loyalty) {{-- FIDELITE_MASQUEE : programme non branché --}}
                 <div class="loyalty-card">
                     <div class="loyalty-content">
                         <div class="loyalty-icon">
@@ -822,7 +822,7 @@
                             <i class="fas fa-chevron-right quick-action-arrow"></i>
                         </a>
 
-                        @if($loyalty)
+                        @if(false && $loyalty) {{-- FIDELITE_MASQUEE : programme non branché --}}
                         <a href="{{ route('profile.loyalty') }}" class="quick-action-item">
                             <div class="quick-action-left">
                                 <div class="quick-action-icon loyalty">
