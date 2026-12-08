@@ -823,9 +823,11 @@
             <a href="{{ route('profile.addresses') }}" class="sidebar-link {{ request()->routeIs('profile.addresses*') ? 'active' : '' }}">
                 <span class="icon">📍</span> Mes Adresses
             </a>
+            {{-- FIDELITE_MASQUEE : programme non branché (voir page profile.loyalty)
             <a href="{{ route('profile.loyalty') }}" class="sidebar-link {{ request()->routeIs('profile.loyalty') ? 'active' : '' }}">
                 <span class="icon">⭐</span> Fidélité
             </a>
+            --}}
             <a href="{{ route('profile.wishlist') }}" class="sidebar-link {{ request()->routeIs('profile.wishlist*') ? 'active' : '' }}">
                 <span class="icon">❤️</span> Mes Favoris
             </a>
